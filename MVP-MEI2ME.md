@@ -6,8 +6,6 @@ O sistema tem como objetivo auxiliar o MEI em todos os processos que podem ser f
 
 As únicas integrações com sistemas externos serão realizadas via APIs, visando o funcionamento do ChatBot de IA e do OCR para processamento de documentos.
 
-## Sumário
-
 ## **Requisitos Funcionais do MVP**
 
 |ID  |Módulo                                           |Descrição                                                                                                                  |
