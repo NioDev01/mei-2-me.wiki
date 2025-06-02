@@ -8,7 +8,7 @@ Esta seção centraliza a documentação conceitual e técnica do projeto MEI2ME
 -   **Objetivo Geral**: Desenvolver uma plataforma digital utilizando Node.js, React.js, PostgreSQL, OCR e IA para simplificar a transição MEI-ME.
 -   **Público-Alvo**: Microempreendedores Individuais (MEIs) no Brasil que estão próximos do limite de faturamento ou que precisam/desejam migrar para Microempresa (ME).
 -   **Escopo do MVP**: O sistema foca em auxiliar o MEI nos processos autônomos da transição, oferecendo orientação e direcionamento quando a intervenção de contadores ou órgãos governamentais é necessária. As únicas integrações externas previstas no MVP são via APIs para Chatbot (IA) e OCR.
-    -   [[Link para o Documento do MVP Final]] *(Referenciar `mvp_final_tcc.md`)*
+    -   [[MVP MEI2ME]] *(Referenciar `mvp_final_tcc.md`)*
 
 ## 2. Requisitos
 
