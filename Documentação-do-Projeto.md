@@ -1,5 +1,7 @@
 # Documentação do Projeto
 
+![Work in Progress](https://png.pngtree.com/png-vector/20220616/ourmid/pngtree-work-in-progress-warning-sign-with-yellow-and-black-stripes-painted-png-image_5060340.png)
+
 Esta seção centraliza a documentação conceitual e técnica do projeto MEI2ME.
 
 ## 1. Visão Geral e Escopo
@@ -27,15 +29,9 @@ Esta seção centraliza a documentação conceitual e técnica do projeto MEI2ME
     -   **Backend**: API RESTful desenvolvida com NestJS (Node.js) e TypeScript, seguindo princípios de arquitetura modular.
     -   **Banco de Dados**: PostgreSQL, gerenciado via TypeORM (ou Prisma).
     -   **Infraestrutura**: Docker e Docker Compose para ambientes de desenvolvimento e produção (deploy em Vercel/Render/Railway).
+
 -   **Diagrama de Arquitetura**: *(Incorporar aqui um diagrama visual da arquitetura)*
-    ```mermaid
-    graph TD
-        A[Usuário (Navegador)] --> B(Frontend - React);
-        B --> C{API Backend - NestJS};
-        C --> D[Banco de Dados - PostgreSQL];
-        C --> E{API Externa - IA Chatbot};
-        C --> F{API Externa - OCR (Futuro)};
-    ```
+
 -   **Justificativas Tecnológicas**: Ver seção 9.9 do [[Documento Completo do TCC]].
 
 ## 4. Modelo de Dados
@@ -74,5 +70,3 @@ Esta seção centraliza a documentação conceitual e técnica do projeto MEI2ME
 -   **Personas**: Baseado no documento [[Persona MEI-ME - Estratégia e Posicionamento.pdf]].
 
 *(Nota: Substitua os placeholders `[[Link para ...]]` pelos links reais para as outras páginas da Wiki ou documentos externos/internos ao repositório.)*
-
-![Work in Progress](https://png.pngtree.com/png-vector/20220616/ourmid/pngtree-work-in-progress-warning-sign-with-yellow-and-black-stripes-painted-png-image_5060340.png)
