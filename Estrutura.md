@@ -1,5 +1,3 @@
-# Anatomia MEI2ME
-
 ## Front-end
 
 
