@@ -1,5 +1,3 @@
-# Guia de Contribuição
-
 Este guia de contribuição foi criado com o objetivo de padronizar e facilitar a colaboração entre desenvolvedores, promovendo a melhoria contínua do software.
 
 ## Como começar a contribuir?
