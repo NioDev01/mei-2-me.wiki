@@ -43,7 +43,7 @@ Buscamos **democratizar o acesso à informação** e **reduzir a complexidade bu
 ## Status Atual
 
 *   **Fase**: Desenvolvimento do MVP
-*   **Sprint Atual**:
+*   **Sprint Atual**: 1
 *   **Próximos Passos**:
 
 ## Como Usar Esta Wiki
