@@ -19,16 +19,11 @@ As únicas integrações com sistemas externos serão realizadas via APIs, visan
 |RF14|Diagnóstico Inicial                              |O sistema deve informar os riscos caso o MEI continue nessa categoria mesmo estando elegível à migração.                   |
 |RF19|Checklist Inteligente de Documentos              |O sistema deve gerar um checklist adaptado ao perfil do usuário.                                                           |
 |RF20|Checklist Inteligente de Documentos              |O sistema deve explicar por que cada documento é necessário, como obtê-lo e oferecer modelo para download.                 |
-|RF25|Passo a Passo - Geração Guiada do Contrato Social|O sistema deve oferecer um editor interativo de contrato social com formulário dividido em seções.                         |
-|RF28|Passo a Passo - Geração Guiada do Contrato Social|O sistema deve permitir exportação do contrato social em múltiplos formatos (PDF, DOCX).                                   |
 |RF29|Passo a Passo - Registro na Junta Comercial      |O sistema deve fornecer instruções personalizadas por estado para registro na Junta Comercial.                             |
 |RF34|Passo a Passo - Atualização do CNPJ              |O sistema deve fornecer instruções detalhadas para preenchimento do DBE (Documento Básico de Entrada).                     |
-|RF35|Passo a Passo - Atualização do CNPJ              |O sistema deve fornecer checklist de possíveis pendências fiscais que podem impedir a atualização do CNPJ.                 |
 |RF37|Passo a Passo - Atualização do CNPJ              |O sistema deve fornecer orientação para obtenção do CNPJ atualizado.                                                       |
 |RF42|Passo a Passo - Alteração do Regime Tributário   |O sistema deve apresentar comparativo de regimes tributários disponíveis.                                                  |
 |RF43|Passo a Passo - Alteração do Regime Tributário   |O sistema deve fornecer instruções para opção pelo Simples Nacional.                                                       |
-|RF44|Passo a Passo - Alteração do Regime Tributário   |O sistema deve apresentar calendário de prazos críticos para alteração tributária.                                         |
-|RF46|Passo a Passo - Obrigações Fiscais e Contábeis   |O sistema deve apresentar calendário fiscal com as principais obrigações da ME.                                            |
 |RF48|Passo a Passo - Obrigações Fiscais e Contábeis   |O sistema deve orientar sobre a contratação de contador.                                                                   |
 |RF51|Simulador Financeiro                             |O sistema deve calcular e comparar a carga tributária entre MEI e ME com base em dados fornecidos pelo usuário.            |
 |RF55|Assistente Virtual (Chatbot)                     |O sistema deve responder a perguntas frequentes sobre a transição MEI-ME.                                                  |
