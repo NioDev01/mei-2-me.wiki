@@ -37,7 +37,6 @@ As únicas integrações com sistemas externos serão realizadas via APIs, visan
 |RNF01|Usabilidade     |O sistema deve ter interface responsiva, adaptando-se a diferentes tamanhos de tela.            |
 |RNF04|Desempenho      |O tempo de resposta das funções não deve exceder 2 segundos.                                    |
 |RNF02|Usabilidade     |O sistema deve utilizar linguagem simples e acessível, evitando jargões técnicos sem explicação.|
-|RNF09|Confiabilidade  |A precisão do OCR para processamento de documentos deve ser superior a 90%.                     |
 |RNF06|Segurança       |O sistema deve criptografar dados sensíveis em conformidade com a LGPD.                         |
 |RNF10|Confiabilidade  |A acurácia das respostas do chatbot deve ser superior a 85%.                                    |
 |RNF12|Manutenibilidade|O sistema deve seguir uma arquitetura modular para facilitar atualizações.                      |
