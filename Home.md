@@ -19,7 +19,6 @@ O MEI2ME visa ser um **assistente facilitador**, oferecendo:
 
 -   **Diagnóstico Personalizado**: Avaliação da elegibilidade e necessidade de transição.
 -   **Checklist Inteligente**: Lista de documentos adaptada ao perfil do usuário.
--   **Geração Guiada de Documentos**: Auxílio na criação do contrato social.
 -   **Instruções Passo a Passo**: Orientações claras para cada etapa do processo (Junta Comercial, CNPJ, Regime Tributário).
 -   **Simulador Financeiro**: Comparativo de carga tributária entre MEI e ME.
 -   **Assistente Virtual (Chatbot)**: Respostas a dúvidas frequentes e explicação de termos técnicos.
